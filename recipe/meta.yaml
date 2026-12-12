@@ -30,6 +30,7 @@ requirements:
     - pandas
     - graphviz
     - matplotlib
+    - plotly
 test:
   imports:
     - biobuddy
