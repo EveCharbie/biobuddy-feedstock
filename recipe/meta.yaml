@@ -1,5 +1,5 @@
 {% set name = "biobuddy" %}
-{% set version = "0.3.1" %}
+{% set version = "0.3.3" %}
 
 package:
   name: {{ name|lower }}
@@ -29,6 +29,8 @@ requirements:
     - scipy
     - pandas
     - graphviz
+    - matplotlib
+    - plotly
 test:
   imports:
     - biobuddy
