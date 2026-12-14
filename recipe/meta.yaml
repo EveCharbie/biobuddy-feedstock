@@ -6,7 +6,7 @@ package:
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: fde2ee29a3614ef8ad19003db7dfd89dd538f09f43bd1687ff0d438baf59335d
 
 build:
@@ -29,6 +29,8 @@ requirements:
     - scipy
     - pandas
     - graphviz
+    - yeadon
+    - biorbd
     - matplotlib
     - plotly
 test:
